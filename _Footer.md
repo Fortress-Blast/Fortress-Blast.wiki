@@ -1,1 +1,1 @@
-<div style="text-align: center;"><img height="128" width="128" src="https://fortress-blast.github.io/images/emblem.png"></div>
+<div style="text-align: center;"><img style="height: 100px; width: 100px; display: block;" src="https://fortress-blast.github.io/images/emblem.png"></div>
