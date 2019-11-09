@@ -1,0 +1,8 @@
+- Blast: Upon use, this creates an explosion at your location, dealing higher damage to closer enemies. Combine with other sources of damage for quicker kills.
+- Gyrocopter: This powerup lowers your gravity to 25% for 5 seconds. This can be used to clear large gaps or reach new heights, if you are decent at parkour.
+- Mega Mann: You become giant for 10 seconds after using this, and are overhealed to 4 times your original health before use, up to 4 times your maximum health.
+- Shock Absorber: This allows you to resist 75% of all damage and take no knockback for 5 seconds. Use this when trying to kill a player with a high push force.
+- Super Bounce: This reverses your fall speed when you touch the ground and you take no fall damage for 5 seconds. Use it from great heights to surprise your enemies.
+- Super Jump: This launches you into the air. If you jump before using this powerup, you will travel even higher, just watch out for fall damage.
+- Super Speed: This powerup drastically speeds up your movement, but wears off over time. It's great for dodging focused fire.
+- Time Travel: This makes you invisible and fast for 3 seconds, but you cannot attack. Use this to your advantage to get past sentries and difficult opponents.
