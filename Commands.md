@@ -1,0 +1,2 @@
+- `sm_fortressblast` - Opens the Fortress Blast MOTD manual.
+- `sm_setpowerup <player> <#>` - Sets a player's powerup by ID number. Also works with the tags @all, @red, @blue and @me. Only users with the Z flag can use this command.
