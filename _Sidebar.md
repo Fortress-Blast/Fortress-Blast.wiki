@@ -7,8 +7,8 @@
 - [Installation](/fortress-blast/fortress-blast/wiki/Installation)
 - [ConVars](/fortress-blast/fortress-blast/wiki/ConVars)
 #### Maps setup
-- [Powerup locations](/fortress-blast/fortress-blast/wiki/Powerup_locations)
-- [Mannpower setup](/fortress-blast/fortress-blast/wiki/Mannpower_setup)
-- [Mann vs. Machine setup](/fortress-blast/fortress-blast/wiki/Mann_vs._Machine_setup)
+- [Powerup locations](/fortress-blast/fortress-blast/wiki/Powerup-locations)
+- [Mannpower setup](/fortress-blast/fortress-blast/wiki/Mannpower-setup)
+- [Mann vs. Machine setup](/fortress-blast/fortress-blast/wiki/Mann-vs.-Machine_setup)
 #### Contributions
-- [Custom powerup locations](/fortress-blast/fortress-blast/wiki/Custom_powerup_locations)
+- [Custom powerup locations](/fortress-blast/fortress-blast/wiki/Custom-powerup-locations)
