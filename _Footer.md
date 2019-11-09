@@ -1,1 +1,1 @@
-Footer
+<div style="text-align: center;"><img height="128" width="128" src="https://fortress-blast.github.io/images/emblem.png"></div>
