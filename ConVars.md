@@ -2,7 +2,7 @@ ConVars can only be executed manually in the server console or automatically thr
 
 | ConVar | Description | Default |
 | ------ | ----------- | ------- |
-| `sm_fortressblast_action_use <string>` | Sets the input to watch for when a player wants to use a powerup. | attack3 |
+| `sm_fortressblast_action_use <string>` | Sets the input to watch for when a player wants to use a powerup. The following values are accepted: jump, duck, forward, back, use, cancel, left, right, moveleft, moveright, attack2, run, reload, alt1, alt2, score, speed, walk, zoom, weapon1, weapon2, bullrush, grenade1, grenade2 and attack3. | attack3 |
 | `sm_fortressblast_bot <0-1>` | Disables or enables bots using powerups within a random amount of time. | 1 |
 | `sm_fortressblast_bot_min <#>` | Sets the minimum time after which bots should use a powerup. Requires `sm_fortressblast_bot` be set to 1. | 2 |
 | `sm_fortressblast_bot_max <#>` | Sets the maximum time in which bots must use a powerup. Requires `sm_fortressblast_bot` be set to 1. | 15 |
