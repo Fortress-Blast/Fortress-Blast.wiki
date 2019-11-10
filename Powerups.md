@@ -8,7 +8,7 @@ All of the powerups in the first public release of Fortress Blast were inherited
 - **Super Speed** - The user's speed is drastically increased but gradually wears off. *[Elaboration needed.]*
 - **Super Jump** - When this powerup is used, the user's upward velocity is immediately set to 800. The only exception to this is when Mega Mann is active, in which case the upward velocity is only set to half this value. *[The velocity should be increased by the desired value, not set to it.]*
 - **Gyrocopter** - This powerup lasts for 5 seconds, during which the user experiences 50% gravity.
-- **Time Travel** - This powerup lasts for 3 seconds, during which the user is invisible and cannot attack or use their grappling hook. Their maximum speed is also set to 520 Hammer units per second during this time. *[The maximum speed should be at maximum double the class' original speed.]*
+- **Time Travel** - This powerup lasts for 3 seconds, during which the user is invisible and cannot attack or use their grappling hook. Their maximum speed is also set to 520 Hammer units per second during this time.
 
 0.3 powerups
 ----------------------
