@@ -2,9 +2,9 @@ Powerup locations in a map are defined by the file `scripts/fortress_blast/power
 
 ```
 {
-    "flipx": true, "flipy": true, "centerx": "0.0", "centery": "0.0",
-    "1-x": "0.0", "1-y": "0.0", "1-z": "0.0",
-    "2-x": "0.0", "2-y": "0.0", "2-z": "0.0"
+    "flipx": false, "flipy": true, "centerx": "0.0", "centery": "0.0",
+    "1-x": "64.0", "1-y": "0.0", "1-z": "0.0",
+    "2-x": "0.0", "2-y": "64.0", "2-z": "0.0"
 }
 ```
 
