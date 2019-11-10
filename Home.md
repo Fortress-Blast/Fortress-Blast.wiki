@@ -1,3 +1,6 @@
-Fortress Blast is a Team Fortress 2 server mod created by Naleksuh and Jack5 that adds powerups from the Marble Blast series into TF2. It can be run on top of other gamemodes and server mods. Fortress Blast is mostly dependent on user-defined spawning locations, but comes packaged with support for many official and custom maps.
+![Fortress Blast](https://fortress-blast.github.io/images/logo.png)
 
-You can see your ready powerup on the right side of your HUD in-game. Press the 'Special attack' key to use it. This bind is set to MOUSE3 by default, but you can change this in TF2's Options. This key may be used for something else on the server, in which case the required action will be displayed in chat when you press Special attack.
+Welcome to the Fortress Blast wiki!
+-----------------------------------
+
+This wiki is designed for server owners that are looking to understand and/or expand the capabilities of the Fortress Blast plugin.
