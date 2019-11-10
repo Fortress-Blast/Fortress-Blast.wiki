@@ -6,6 +6,6 @@
     - [Custom powerup locations](/fortress-blast/fortress-blast/wiki/Custom-powerup-locations)
 - [Commands](/fortress-blast/fortress-blast/wiki/Commands)
 - [ConVars](/fortress-blast/fortress-blast/wiki/ConVars)
-    - [Mann vs. Machine setup](/fortress-blast/fortress-blast/wiki/Mann-vs.-Machine_setup)
+    - [Mann vs. Machine setup](/fortress-blast/fortress-blast/wiki/Mann-vs.-Machine-setup)
     - [PASS Time setup](/fortress-blast/fortress-blast/wiki/PASS-Time-setup)
 - *[Player manual](https://fortress-blast.github.io/index.html)*
