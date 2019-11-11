@@ -1,4 +1,4 @@
-It is wise to fully understand [how powerup locations are defined](/fortress-blast/fortres-blast/wiki/Powerup-locations) before reading this page.
+It is wise to fully understand [how powerup locations are defined](/fortress-blast/fortress-blast/wiki/Powerup-locations) before reading this page.
 
 The following are instructions on how to make a .json file.
 
