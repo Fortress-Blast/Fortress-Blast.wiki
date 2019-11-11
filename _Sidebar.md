@@ -1,7 +1,7 @@
 [Home](/fortress-blast/fortress-blast/wiki)
 
 - [Installation](/fortress-blast/fortress-blast/wiki/Installation)
-    - [Recompiling plugin code](/fortress-blast/fortress-blast/wiki/Recompiling-plugin-code)
+    - [Recompiling code](/fortress-blast/fortress-blast/wiki/Recompiling-code)
 - [Powerups](/fortress-blast/fortress-blast/wiki/Powerups)
     - [Powerup locations](/fortress-blast/fortress-blast/wiki/Powerup-locations)
     - [Custom powerup locations](/fortress-blast/fortress-blast/wiki/Custom-powerup-locations)
