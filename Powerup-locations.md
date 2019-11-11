@@ -22,4 +22,5 @@ In order to ensure a valid .json file, the following rules should be adhered to:
 
 - If flipping is required, keep the flipping and map center attributes on the topmost content line. Otherwise, the entire line and its attributes can safely be removed.
 - Keep the X-axis, Y-axis and Z-axis coordinate attributes together in triplets on each other content line, in order from 1 onwards.
+- All coordinate attributes should have a single decimal point.
 - Make sure to place a comma at the end of every content line except for the last.
