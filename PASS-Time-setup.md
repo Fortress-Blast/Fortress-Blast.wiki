@@ -1,0 +1,3 @@
+In PASS Time, the Special attack key is used for players to call for a pass. If the key is repeatedly pressed or held down, the player will be kicked from the server for spamming the call command. For this reason, it is not ideal to have the Special attack key also assigned to using powerups in Fortress Blast.
+
+To fix the above problem, it is recommended that in the .cfg files for each PASS Time map on the server, the [ConVar](/fortress-blast/fortress-blast/wiki/ConVars) `sm_fortressblast_action_use` be set to reload, or some other action that is not attack3.
