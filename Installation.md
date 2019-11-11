@@ -6,6 +6,4 @@ To perform a basic install of Fortress Blast, complete the following steps.
 
 The above install only comes with support for a limited number of official Team Fortress 2 maps. Visit the [maps repository](https://github.com/Fortress-Blast/Fortress-Blast-Maps) and download the master branch for even more map support of both official and custom maps. If a map you are hosting is not supported, you can create [custom powerup locations](/fortress-blast/fortress-blast/wiki/Custom-powerup-locations) of your own.
 
-This basic installation does not allow you to edit and recompile the Fortress Blast code. In order to modify the plugin beyond powerup locations, you must complete the following steps in addition to the above:
-
-*[Needs elaboration.]*
+This basic installation does not allow you to [edit and recompile the Fortress Blast code](/fortress-blast/fortress-blast/wiki/Recompiling-code).
