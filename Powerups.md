@@ -1,7 +1,7 @@
 Powerups are spawned in set locations around a map at the start of a round (depending on the current map's associated .json file), and/or are dropped when players die (depending on the settings of the ConVar `sm_fortressblast_drop` and its sub-ConVars). Powerups that are spawned at the start of a round are permanent and respawn 10 seconds when collected, however other powerups only exist for 15 seconds upon spawn and do not respawn when collected.
 
-| Powerup | ID | Bit ID | Description |
-| ------- | -- | ------ | ----------- |
+| Powerup | ID | Bit | Description |
+| ------- | -- | --- | ----------- |
 | **Super Bounce** | 1 | 1 | This powerup lasts for 5 seconds, during which no fall damage is taken, and a blue teleporter trail is visible behind the user. If Super Bounce is active and the user's downward velocity is higher than 250 Hammer units per second, they will be thrown into the air with the same velocity when they touch the ground. Gravity will reduce the velocity over time, meaning that jumping from a standstill will only net about 3 bounces under normal conditions. |
 | **Shock Absorber** | 2 | 2 | This powerup lasts for 5 seconds, during which the user has 75% damage resistance, full knockback immunity and a red teleporter trail visible behind them. |
 | **Super Speed** | 3 | 4 | The user's speed is drastically increased but gradually wears off. *[Elaboration needed.]* |
