@@ -1,4 +1,4 @@
-Powerups are spawned in set locations around a map at the start of a round (depending on the current map's associated .json file), and/or are dropped when players die (depending on the settings of the ConVar `sm_fortressblast_drop` and its sub-ConVars). Powerups that are spawned at the start of a round are permanent and respawn 10 seconds when collected, however other powerups only exist for 15 seconds upon spawn and do not respawn when collected.
+Powerups are spawned in set locations around a map at the start of a round (depending on the current map's associated .json file), and/or are dropped when players die (depending on the settings of the ConVar `sm_fortressblast_drop` and its sub-ConVars). Powerups that are spawned at the start of a round are permanent and respawn 10 seconds when collected, however other powerups only exist for 15 seconds upon spawn and do not respawn when collected. Particular powerups can be disabled by setting the value of the [bitfield](/fortress-blast/fortress-blast/wiki/ConVars) `sm_fortressblast_powerups`.
 
 | Powerup | ID | Bit | Description |
 | ------- | -- | --- | ----------- |
