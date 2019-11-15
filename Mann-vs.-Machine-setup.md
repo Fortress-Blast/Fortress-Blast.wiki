@@ -6,4 +6,4 @@ There is no way to prevent bots from collecting powerups in Fortress Blast. As a
 Allow bots to use powerups
 --------------------------
 
-On the other hand, if the intention is for bots to use powerups, drops can be utilised for this purpose. Set both `sm_fortressblast_bot_min` and `sm_fortressblast_bot_max` to 0, `sm_fortressblast_drop` to 2 and `sm_fortressblast_drop_team` to 3 in the aforementioned .cfg file, and adjust `sm_fortressblast_drop_rate` to your liking.
+On the other hand, if the intention is for bots to use powerups, drops can be utilised for this purpose. Set `sm_fortressblast_drop` to 2 and `sm_fortressblast_drop_team` to 3 in the aforementioned .cfg file, and adjust `sm_fortressblast_bot_min`, `sm_fortressblast_bot_max` and `sm_fortressblast_drop_rate` to your liking.
