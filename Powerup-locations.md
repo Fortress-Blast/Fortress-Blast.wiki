@@ -1,4 +1,4 @@
-Powerup locations in a map are defined by the file `tf/scripts/fortress_blast/powerup_spots/<map name here>.json`. Below is an example of a valid .json file. If a .json file is found to be invalid, it will not be used by Fortress Blast to spawn powerups.
+Powerup locations in a map are defined by the file `tf/scripts/fortress_blast/powerup_spots/<map name here>.json`. Below is an example of a valid .json file. If there is a syntax error in a .json file, it will not be used by Fortress Blast to spawn powerups, but it will be treated as a valid file by [ConVars](/fortress-blast/fortress-blast/wiki/ConVars).
 
 ```
 {
